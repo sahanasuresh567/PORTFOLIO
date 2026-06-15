@@ -4,8 +4,8 @@ Thank you for visiting my portfolio repository.
 
 If you have any questions, feedback, or opportunities, feel free to contact me:
 
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: https://linkedin.com/in/yourusername
-- 🐙 GitHub: https://github.com/yourusername
+- 📧 Email: sahanarevathi1@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/sahana0987/
+- 🐙 GitHub: https://github.com/sahanasuresh567
 
 I look forward to connecting with fellow developers, cybersecurity enthusiasts, and potential collaborators.
